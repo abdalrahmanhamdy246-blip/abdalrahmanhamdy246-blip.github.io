@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.abdalrahmanhamdy.qulha",
+      "sha256_cert_fingerprints": [
+        "C3:8A:85:C9:FF:41:07:3E:34:7B:80:2C:E0:17:31:1A:ED:52:6F:F5:03:5D:08:48:13:13:8F:6F:38:37:31:4B"
+      ]
+    }
+  }
+]
